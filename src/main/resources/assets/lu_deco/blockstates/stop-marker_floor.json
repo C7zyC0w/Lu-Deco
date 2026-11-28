@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north": { "model": "lu_deco:block/stop-marker_floor", "y": 0 },
+	"facing=northeast": { "model": "lu_deco:block/stop-marker_floor_diagonal", "y": 0 },
+    "facing=east":  { "model": "lu_deco:block/stop-marker_floor", "y": 90 },
+	"facing=southeast": { "model": "lu_deco:block/stop-marker_floor_diagonal", "y": 90 },
+    "facing=south": { "model": "lu_deco:block/stop-marker_floor", "y": 180 },
+	"facing=southwest": { "model": "lu_deco:block/stop-marker_floor_diagonal", "y": 180 },
+    "facing=west":  { "model": "lu_deco:block/stop-marker_floor", "y": 270 },
+	"facing=northwest": { "model": "lu_deco:block/stop-marker_floor_diagonal", "y": 270 }
+  }
+}

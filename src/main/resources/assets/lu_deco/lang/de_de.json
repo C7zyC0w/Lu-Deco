@@ -1,0 +1,9 @@
+{
+  "item_group.lu_deco.lu_deco": "LU Deco",
+  "block.lu_deco.lu_buffer_1": "LU Puffer 1",
+  "block.lu_deco.lu_light_a": "LU Licht A",
+  "block.lu_deco.lu_light_b1": "LU Licht B",
+  "block.lu_deco.stop-marker_wall": "Haltetafel (Wandmontiert)",
+  "block.lu_deco.stop-marker_floor": "Haltetafel",
+  "block.lu_deco.stop-marker_pole": "Haltetafel Pole"
+}

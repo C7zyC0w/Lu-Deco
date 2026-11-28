@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north": { "model": "lu_deco:block/lu_buffer_1", "y": 0 },
+
+    "facing=east":  { "model": "lu_deco:block/lu_buffer_1", "y": 90 },
+
+    "facing=south": { "model": "lu_deco:block/lu_buffer_1", "y": 180 },
+
+    "facing=west":  { "model": "lu_deco:block/lu_buffer_1", "y": 270 }
+
+  }
+}

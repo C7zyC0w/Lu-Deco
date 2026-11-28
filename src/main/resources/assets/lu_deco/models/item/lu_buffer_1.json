@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lu_deco:item/buffer_1_icon"
+  }
+}

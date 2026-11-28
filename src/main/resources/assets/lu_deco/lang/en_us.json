@@ -1,0 +1,9 @@
+{
+  "item_group.lu_deco.lu_deco": "LU Deco",
+  "block.lu_deco.lu_buffer_1": "LU Buffer 1",
+  "block.lu_deco.lu_light_a": "LU Light A",
+  "block.lu_deco.lu_light_b1": "LU Light B",
+  "block.lu_deco.stop-marker_wall": "Stop Marker (Wall-mounted",
+  "block.lu_deco.stop-marker_floor": "Stop Marker",
+  "block.lu_deco.stop-marker_pole": "Stop Marker Pole"
+}
